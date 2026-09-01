@@ -881,6 +881,7 @@ footer {
 @media(max-width:800px) {
     .container {
         width: min(100% - 36px, 600px)
+        
     }
 
     .navbar {
@@ -2077,4 +2078,8 @@ button:hover,
   position: relative !important;
   top: 35px !important;
   transform: none !important;
+}
+.hero-content {
+  margin-top: 20px !important;
+  padding: 20px 20px !important;
 }
