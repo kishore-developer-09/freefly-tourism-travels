@@ -1,6 +1,7 @@
 import { useState,useEffect,useRef } from 'react'
 import { FaFacebookF, FaInstagram, FaTwitter } from 'react-icons/fa'
 import aboutHero from './assets/about-hero.png'
+import heroMountain from './assets/hero-mountain.png';
 import packagesHero from "./assets/packages-hero.png";
 import servicesHero from "./assets/services-hero.png";
 import galleryHero from "./assets/gallery-hero.png";
@@ -552,7 +553,7 @@ function PageHero({ eyebrow, title, copy, image }) {
 
 function About() {
   return (
-    <main>
+    <main className="about-page">
 
       <PageHero
         eyebrow="Our story"
